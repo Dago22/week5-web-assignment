@@ -1,0 +1,27 @@
+
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  background-color: darkblue;
+}
+header {
+  background-color: darkgreen;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+section {
+  padding: 20px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 8px;
+}
+button {
+  margin-top: 10px;
+}
